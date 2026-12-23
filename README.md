@@ -43,8 +43,8 @@ Tools Used
 - EDA Playground
 
 Simulation
+<img width="1898" height="431" alt="Screenshot 2026-12-23 105340" src="https://github.com/user-attachments/assets/153d6978-0492-4f1e-829a-963f53b60ae6" />
 
-The testbench applies input combinations and observes the ALU output.
 
 Author
 
